@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="text-table-formatter-1.1.2">
+    <CLASSES>
+      <root url="jar://D:/zip/text-table-formatter-1.1.2.jar!/" />
+      <root url="jar://D:/zip/postgresql-42.7.5.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
